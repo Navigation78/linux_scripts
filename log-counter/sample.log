@@ -1,0 +1,8 @@
+2026-11-29 10:00:01 INFO Server started on port 3000
+2026-11-29 10:00:05 INFO Connected to database
+2026-11-29 10:01:12 ERROR Failed to fetch user profile
+2026-11-29 10:02:30 WARNING Slow response: 2.4s
+2026-11-29 10:03:44 ERROR Database connection timed out
+2026-11-29 10:04:10 INFO Retry succeeded
+2026-11-29 10:05:59 ERROR Payment request failed with status 500
+2026-11-29 10:06:20 INFO Health check OK
